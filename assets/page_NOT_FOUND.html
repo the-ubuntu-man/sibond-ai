@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      @import url("/src/css_plus.css");
+
+      :root {
+        background: black;
+      }
+
+      * {
+        color: white;
+        font-family: poppins;
+      }
+
+      header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header * {
+        user-select: none;
+      }
+
+      header h1 {
+        animation: spin_1sdelay infinite 1.75s linear;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      button {
+        color: white;
+        background: #3a3a3a;
+        border: 1px solid white;
+        border-radius: 2px;
+        font-size: 1.25rem;
+        border-radius: 5px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: background 1s ease-in;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        button {
+          border: none;
+          cursor: pointer;
+        }
+
+        button::before {
+          content: "";
+          position: absolute;
+          padding: 3px;
+          z-index: -1;
+          height: 100%;
+          width: 100%;
+          background: black;
+          border: 1px solid white;
+          border-radius: 5px;
+          transition: background 1s ease-in-out;
+        }
+
+        button:hover::before {
+          background-color: white;
+        }
+
+        button:hover {
+          background: oklch(from #3a3a3a calc(l - 0.1) c h);
+        }
+      }
+
+      @keyframes spin_1sdelay {
+        from {
+          transform: rotateZ(0deg);
+        }
+        33% {
+          transform: rotateZ(360deg);
+        }
+        100% {
+          transform: rotateZ(360deg);
+        }
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sibond | 404</title>
+  </head>
+  <body>
+    <header>
+      <h1><strong>404</strong></h1>
+      <h3>This page is not available</h3>
+    </header>
+    <hr />
+    <main>
+      <p class="content">This page couldnt be found</p>
+      <button
+        onclick="history.go(-1) || window.open(location.origin, '_self')"
+        class="Return-Button"
+      >
+        Return Home
+      </button>
+    </main>
+  </body>
+</html>

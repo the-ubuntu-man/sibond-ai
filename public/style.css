@@ -1,0 +1,191 @@
+@import url("/src/css_plus.css");
+
+body {
+  background-color: black;
+  color: white;
+  font-family: poppins;
+}
+
+header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  height: 20%;
+}
+
+header h1 {
+  --flicker-color: red;
+  color: white;
+  animation: flicker_color 1 0.75s linear;
+  padding: 5px;
+}
+
+.leaf {
+  height: 20px;
+  width: 20px;
+  background-color: lime;
+  border-radius: 10px 0 10px 0;
+  position: relative;
+  top: 10px;
+  --start: white;
+  --end: lime;
+  animation: background_S_E 1 2s ease-out;
+}
+
+.sidebar-container {
+  height: 100%;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  width: 20px;
+}
+
+.sidebar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  height: 90%;
+  width: 120px;
+  background: linear-gradient(to bottom left, #3f3f3f, #2f2f2f);
+  border: 1px solid white;
+  border-radius: 20px;
+}
+
+main {
+  height: calc(100% - (20% + 10px));
+  position: absolute;
+  width: 100vw;
+}
+
+main,
+header,
+hr {
+  padding: 0;
+  margin: 0;
+}
+
+footer {
+  width: 100%;
+  height: calc(100% - (100% - (5% + 10px)));
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#AI_prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#AI_prompt textarea {
+  position: relative;
+  padding: 5px;
+  font-size: 0.75rem;
+  width: 80vw;
+  resize: none;
+  position: relative;
+  field-sizing: content;
+  border-radius: 20px;
+  background-color: #3a3a3a;
+  outline: none;
+  border: 1px solid white;
+  color: white;
+  font-family: poppins;
+}
+
+#AI_prompt textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px #007bff;
+  z-index: 1;
+}
+
+#AI_prompt input {
+  font-size: 1.5rem;
+  font-family: poppins;
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  border-radius: 50%;
+  color: black;
+  background-color: white;
+  box-shadow: 0 0 10px white;
+  transition: box-shadow 1s linear;
+}
+
+#AI_prompt input:hover {
+  cursor: pointer;
+  box-shadow: 0 0 20px white;
+}
+
+.chat {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  left: 140px;
+  width: calc(100% - 140px);
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+.bubble {
+  padding: 5px 10px;
+  display: inline-block;
+  border-radius: 10px;
+  width: auto;
+  max-width: 120px;
+  font-family: poppins;
+  font-size: 12px;
+}
+
+.ai {
+  background-color: #007bff;
+  align-self: flex-end;
+}
+
+.user {
+  background-color: #3a3a3a;
+  align-self: flex-start;
+}
+
+.attach-button-tk,
+.attach-button-rc {
+  padding: 2px;
+  border-radius: 12px;
+  color: white;
+  border: 1px solid white;
+  background-color: #2f2f2f;
+  font-family: poppins;
+  cursor: pointer;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bubble {
+    font-size: 20px;
+    max-width: 50%;
+  }
+}
+
+#AI_prompt textarea:read-only {
+  opacity: 70%;
+  color: #3a3a3a;
+}
+
+.loader {
+  align-self: center;
+  background-color: navy;
+  opacity: 70%;
+  --start: white;
+  --end: navy;
+
+  animation: background_S_E 1 1s linear;
+}
+
+.stopped {
+  align-self: center;
+  background-color: #007bff;
+}

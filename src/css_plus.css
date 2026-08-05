@@ -1,0 +1,46 @@
+@font-face {
+  font-family: poppins;
+  src: url("/src/poppins.ttf");
+}
+
+@keyframes flicker_color {
+  from {
+    color: currentColor;
+  }
+  50% {
+    color: var(--flicker-color);
+  }
+}
+
+@keyframes flicker_background {
+  from {
+    background-color: var(--start);
+  }
+  50% {
+    background-color: var(--end);
+  }
+}
+
+@keyframes background_S_E {
+  from {
+    background-color: var(--start);
+  }
+  to {
+    background-color: var(--end);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotateZ(0deg);
+  }
+  to {
+    transform: rotateZ(360deg);
+  }
+}
+
+body,
+main {
+  padding: 0;
+  margin: 0;
+}
