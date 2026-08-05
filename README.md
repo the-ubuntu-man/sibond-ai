@@ -23,4 +23,4 @@ Additonally go to shortcuts > automation > + > Sibond Connect
 
 click "is Turned off" and "run immediatly", without Notify when run on. Then select the ai connect shortcut
 
-#### [Video](https://drive.google.com/file/d/18Q5FLzAw_N5DldDXkaqnICI8XdaHZkIe/view?usp=sharing)
+#### [Video](https://drive.google.com/file/d/17-4SufWokGhCfwNYPsF-Wcs5sSugkMmv/view?usp=sharing)
